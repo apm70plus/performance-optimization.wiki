@@ -6,7 +6,7 @@
 3. WEB应用的快速搭建和简单演示
 
 ### 如何设计RESTful架构风格的API
-[>>>>>](restful-introduction)  
+[>>>>> RESTful介绍](restful-introduction)  
 RESTful架构，就是目前最流行的一种互联网软件架构。它结构清晰、符合标准、易于理解、扩展方便，所以正得到越来越多网站的采用。
 
 - 理解REST（Representational State Transfer）含义
@@ -36,4 +36,4 @@ RESTful架构，就是目前最流行的一种互联网软件架构。它结构�
 - JSON格式返回固定结构的结果和错误信息
 
 ### WEB应用的快速搭建和简单演示
-[>>>>>](springboot_web_develop)
+[>>>>> WEB应用的快速搭建](springboot_web_develop)
