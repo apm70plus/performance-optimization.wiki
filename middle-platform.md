@@ -1,0 +1,5 @@
+1. [数据中台是产品或者方案吗？](middle_platform_series_1)  
+2. [白话中台战略-1开篇：中台是个什么鬼？](https://mp.weixin.qq.com/s?__biz=MjM5MDk5OTA0NA==&mid=2649973730&idx=1&sn=ac12bb88f6f132c915e14ae5eab18523&chksm=bebbf48989cc7d9ff9decb1889705b6f18456d08c6fbf098db39c9614200d1b631c5370fd682&mpshare=1&scene=1&srcid=#rd)  
+3. [白话中台战略-2 中台到底长啥样？](https://mp.weixin.qq.com/s?__biz=MjM5MDk5OTA0NA==&mid=2649973735&idx=1&sn=2388dd1c681aeae590d1e4edea747eda&chksm=bebbf48c89cc7d9aa8f65c8395817c6ca4d6c5f83dbf5e621f61689e7bde6bd9b6755c11c5ef&mpshare=1&scene=1&srcid=#rd)  
+4. [白话中台战略-3：中台的定义](https://mp.weixin.qq.com/s?__biz=MjM5MDk5OTA0NA==&mid=2649973750&idx=1&sn=a379e3722d78a9b3a87e0a8b12b1d985&chksm=bebbf49d89cc7d8b855b102ac3ba8be522e29effa0ad27a5aff142015627d1ef56098bb40b97&mpshare=1&scene=1&srcid=#rd)  
+5. [白话中台战略-番外篇：从互联网巨头变阵看中台战略](https://mp.weixin.qq.com/s?__biz=MjM5MDk5OTA0NA==&mid=2649973740&idx=1&sn=59bde225350f706aef07abe1bff8399e&chksm=bebbf48789cc7d912eaeb619df2adc64e359cffd47469bce05e4ccd6437ff552a2671dbe67f5&mpshare=1&scene=1&srcid=#rd)  

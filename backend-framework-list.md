@@ -1,0 +1,7 @@
+[framework-web](framework-web-show)  
+[framework-jpa](framework-jpa-show)  
+[framework-shiro-auth](framework-shiro-auth-show)  
+[framework-shiro-rbac](framework-shiro-rbac-show)  
+[framework-kaptcha](framework-kaptcha-show)  
+[framework-generator](framework-generator-show)  
+[framework-fileserver](framework-fileserver-show)  
