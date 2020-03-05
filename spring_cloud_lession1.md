@@ -7,7 +7,7 @@
 
 **架构的演进**
 
-![jiagou-yanjin](uploads/2682e97ffbdf058cd81cb36509e49a5c/jiagou-yanjin.png)
+![jiagou-yanjin](https://raw.githubusercontent.com/wiki/apm70plus/performance-optimization/uploads/2682e97ffbdf058cd81cb36509e49a5c/jiagou-yanjin.png)
 
 **单应用架构模式** 
 - 开发简单
@@ -38,26 +38,26 @@
 
 ### 微服务典型架构模式
 - 链式架构  
-![链式架构](uploads/4b503ba2d39da214f6a7ec67cfb7e32a/链式架构.png)
+![链式架构](https://raw.githubusercontent.com/wiki/apm70plus/performance-optimization/uploads/4b503ba2d39da214f6a7ec67cfb7e32a/链式架构.png)
 
 - 聚合器架构  
-![聚合器架构](uploads/e5a73cdee03cbd2c3d4b49105a776f4e/聚合器架构.png)
+![聚合器架构](https://raw.githubusercontent.com/wiki/apm70plus/performance-optimization/uploads/e5a73cdee03cbd2c3d4b49105a776f4e/聚合器架构.png)
 
 - 消息架构  
-![事件驱动架构](uploads/ec4fce1d2e9fab53ea7cece6d39173bc/事件驱动架构.png)
+![事件驱动架构](https://raw.githubusercontent.com/wiki/apm70plus/performance-optimization/uploads/ec4fce1d2e9fab53ea7cece6d39173bc/事件驱动架构.png)
 
 - 电商平台多层架构  
-![混合型架构](uploads/deac24b64a1ca096e0a08ffd036c016f/混合型架构.png)
+![混合型架构](https://raw.githubusercontent.com/wiki/apm70plus/performance-optimization/uploads/deac24b64a1ca096e0a08ffd036c016f/混合型架构.png)
 
 ### 微服务的全家桶 —— Spring Cloud
 
 **SpringCloud典型的微服务架构**
 
-![microservices](uploads/724d7883bbca5c0413862f0154891783/microservices.png)
+![microservices](https://raw.githubusercontent.com/wiki/apm70plus/performance-optimization/uploads/724d7883bbca5c0413862f0154891783/microservices.png)
 
 **基于SpringCloud对一个复杂系统可能的分解如下**
 
-![cloud-microservice-1](uploads/d0de95f2a18f42645a7df208a9e4b154/cloud-microservice-1.png)
+![cloud-microservice-1](https://raw.githubusercontent.com/wiki/apm70plus/performance-optimization/uploads/d0de95f2a18f42645a7df208a9e4b154/cloud-microservice-1.png)
 
 **Spring Cloud核心成员**
 
@@ -77,9 +77,3 @@
 ### Spring Cloud Demo演示
 
 ### Q&A
-
-### 培训资料. 
-
-[培训视频下载](http://10.4.126.208:9090/download/培训资料/微服务/微服务架构介绍.mov)  
-[Demo源码下载](uploads/a0b2a43e6a62edfdc1cfc6925d7c1879/microservice-demo.tar.gz)  
-要想运行demo，需要配置下maven私服，[配置参考文档](backent_maven_config)
