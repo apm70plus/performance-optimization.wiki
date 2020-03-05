@@ -8,14 +8,14 @@
 
 ## 后端WEB应用开发
 ### 第一课内容：
-[SpringBoot WEB开发——（一）编写API](web_develop_lession1)
+[SpringBoot WEB开发（一）编写API](web_develop_lession1)
 1. 如何设计RESTful架构风格的API
 2. Framework对RESTful架构的体现
 3. WEB应用的快速搭建和简单演示
 
 ---
 ### 第二课内容：
-[SpringBoot WEB开发——（二）WEB应用进阶](web_develop_lession2)
+[SpringBoot WEB开发（二）WEB应用进阶](web_develop_lession2)
 1. 校验框架
 2. 过滤器和拦截器
 3. 属性配置
@@ -23,7 +23,7 @@
 
 ---
 ### 第三课内容：
-[SpringBoot WEB开发——（三）JPA对象关系映射](web_develop_lession3)
+[SpringBoot WEB开发（三）JPA对象关系映射](web_develop_lession3)
 1. OneToOne
 2. OneToMany
 3. ManyToMany
