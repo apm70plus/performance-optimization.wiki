@@ -22,6 +22,9 @@
 
 ## Ios端技术架构
 
+## 技术方案
+[OAuth2第三方授权方案](oauth_thirdpart_auth)
+
 ## 服务器环境部署
 [centos 内核升级](deploy_centos-kernel-install)  
 [linux jdk8安装](deploy_linux-jdk8-install)  
